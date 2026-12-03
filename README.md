@@ -22,20 +22,20 @@ DeiT-B on ImageNet-1k (dense: 32.18 ms, 81.83 val, 70.95 V2), RTX 5060 Ti, batch
 |---|---|---|---:|---:|---:|---:|
 | DR8.7 | DiffRate | 8.7 GFLOPs | 8.74 | 18.81 | 79.11 | 67.44 |
 | | **LEAF** | | 9.00 | **17.97** | **80.14** | **68.56** |
-| DR10.0 | ToMe | r = 14 | – | 20.62 | 79.33 | 67.35 |
-| | RAPID | r = 14 | – | 20.72 | 80.45 | 68.96 |
+| DR10.0 | ToMe | r = 14 | 9.83 | 20.62 | 79.33 | 67.35 |
+| | RAPID | r = 14 | 9.83 | 20.72 | 80.45 | 68.96 |
 | | **LEAF** | | 10.30 | 20.67 | **80.78** | **69.45** |
-| DR10.4 | One-More-Token | n = 100 | – | 21.73 | 79.36 | 67.94 |
-| | ToMe | r = 13 | – | 21.70 | 79.99 | 68.14 |
-| | ToMe+MLERP | r = 13 | – | 21.46 | 80.17 | 68.59 |
+| DR10.4 | One-More-Token | n = 100 | 11.26 | 21.73 | 79.36 | 67.94 |
+| | ToMe | r = 13 | 10.37 | 21.70 | 79.99 | 68.14 |
+| | ToMe+MLERP | r = 13 | 10.37 | 21.46 | 80.17 | 68.59 |
 | | DiffRate | 10.0 GFLOPs | 9.99 | 21.49 | 80.66 | 69.40 |
 | | **LEAF** | | 10.83 | 21.63 | **81.06** | **69.68** |
-| DR12.5 | ToMe+MLERP | r = 8 | – | 26.75 | 81.31 | 70.16 |
-| | ToFu | r = 8 | – | 26.52 | 81.47 | 70.16 |
+| DR12.5 | ToMe+MLERP | r = 8 | 13.11 | 26.75 | 81.31 | 70.16 |
+| | ToFu | r = 8 | 13.11 | 26.52 | 81.47 | 70.16 |
 | | DiffRate | 12.5 GFLOPs | 12.53 | 26.91 | **81.71** | **71.01** |
 | | **LEAF** | | 13.11 | 26.77 | **81.71** | 71.00 |
 
-–: the FLOPs of the baselines are printed by `leaf evaluate`. Results for the seven backbones, ten re-run baselines, CPU, Tesla T4 and CLIP ViT-B/16 are in the paper.
+GFLOPs of the baselines are counted with torch's FlopCounter on the built model. Results for the seven backbones, ten re-run baselines, CPU, Tesla T4 and CLIP ViT-B/16 are in the paper.
 
 ## Requirements
 
